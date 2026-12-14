@@ -1,4 +1,4 @@
-# SwapMarket
+SwapMarket
 Piattaforma web per la compravendita e lo scambio diretto di libri scolastici usati tramite scansione ISBN.
 
 Criteri:
@@ -49,4 +49,45 @@ Requisiti di dominio
 5. Un annuncio può avere esclusivamente gli stati disponibile, in trattativa o completato.
 6. Un annuncio completato non può essere considerato disponibile per nuove trattative.
 
+
+## **Strengths (Punti di forza)**
+
+- Scansione ISBN tramite fotocamera per identificare rapidamente i libri.
+- Possibilità di vendere, scambiare o donare libri scolastici.
+- Ricerca avanzata per titolo, autore, ISBN e materia.
+- Filtri per scuola, classe e anno scolastico.
+- Chat privata per comunicare direttamente tra utenti.
+- Wishlist e notifiche personalizzate.
+- Risparmio economico per studenti e famiglie.
+- Promozione del riutilizzo dei libri e della sostenibilità ambientale.
+
+Weaknesses (Punti di debolezza)
+
+- Necessità di un numero elevato di utenti per garantire annunci sufficienti.
+- Dipendenza dalla correttezza delle informazioni inserite negli annunci.
+- Possibili difficoltà tecniche nella scansione dei codici ISBN.
+- Complessità nella gestione di vendite, scambi e trattative.
+- Necessità di moderare e verificare gli annunci.
+- Costi di sviluppo, manutenzione e aggiornamento della piattaforma.
+- Dipendenza dalla disponibilità dei libri nella propria zona.
+
+Opportunities (Opportunità)
+
+- Crescente interesse delle famiglie verso il risparmio.
+- Maggiore attenzione alla sostenibilità e all'economia circolare.
+- Possibilità di collaborare con scuole, biblioteche e associazioni studentesche.
+- Espansione della piattaforma in altre città e regioni.
+- Possibilità di ampliare il servizio ai libri universitari.
+- Introduzione di valutazioni e recensioni degli utenti.
+- Possibilità di creare una community di studenti e genitori.
+
+Threats (Minacce)
+
+- Presenza di piattaforme concorrenti per la compravendita di libri usati.
+- Rischio di truffe, annunci falsi e comportamenti scorretti.
+- Possibili violazioni della privacy e problemi di sicurezza informatica.
+- Difficoltà nel raggiungere un numero sufficiente di utenti.
+- Cambiamenti delle edizioni dei libri scolastici che rendono obsolete quelle precedenti.
+- Possibili malfunzionamenti o interruzioni del servizio.
+- Riduzione della domanda di libri usati a causa della diffusione dei materiali digitali.
 
