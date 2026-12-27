@@ -1,5 +1,5 @@
 SwapMarket
-Piattaforma web per la compravendita e lo scambio diretto di libri scolastici usati tramite scansione ISBN.
+Piattaforma web per la compravendita e lo scambio diretto di libri scolastici usati tramite scansione ISBN
 
 Criteri:
 1'cirterio=conoscenza/esperienza dell'utente
